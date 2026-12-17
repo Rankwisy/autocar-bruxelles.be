@@ -19,6 +19,32 @@
   to = "/blog/"
   status = 301
 
+# Old WordPress/Yoast URLs (from the old sitemaps) -> closest new page, 301 to keep ranking
+[[redirects]]
+  from = "/autocar-service/sprinter-van-rental-company-in-brussels-belgium/"
+  to = "/blog/location-minibus-bruxelles/"
+  status = 301
+[[redirects]]
+  from = "/bus-rentals-in-belgium/wedding-bus-rentals-in-belgium/"
+  to = "/services/"
+  status = 301
+[[redirects]]
+  from = "/bus-rentals-in-belgium/services-de-location-autocar-bruxelles/"
+  to = "/services/"
+  status = 301
+[[redirects]]
+  from = "/category/*"
+  to = "/blog/"
+  status = 301
+[[redirects]]
+  from = "/autocar-service/*"
+  to = "/services/"
+  status = 301
+[[redirects]]
+  from = "/bus-rentals-in-belgium/*"
+  to = "/services/"
+  status = 301
+
 # Common WordPress leftovers
 [[redirects]]
   from = "/wp-admin/*"
