@@ -192,3 +192,7 @@ header.top .logo .l2{font-size:clamp(1.5rem,2.3vw,2.2rem);margin-top:0}
 header.top .logo .l3{flex-basis:100%;justify-content:center;margin-top:.7rem}
 header.top.scrolled .logo .l1,header.top.scrolled .logo .l2{font-size:1.25rem}
 }
+
+/* hero video: plays once, holds the last frame; poster image sits behind as fallback */
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+@media(prefers-reduced-motion:reduce){.hero-video{display:none}}
