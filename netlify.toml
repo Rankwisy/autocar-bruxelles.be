@@ -28,3 +28,25 @@
   from = "/feed/*"
   to = "/blog/"
   status = 301
+
+# ---- English site on autocar-bruxelles.com (served from /en/) ----
+[[redirects]]
+  from = "https://www.autocar-bruxelles.com/*"
+  to = "https://autocar-bruxelles.com/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://autocar-bruxelles.com/css/*"
+  to = "/css/:splat"
+  status = 200
+  force = true
+[[redirects]]
+  from = "https://autocar-bruxelles.com/images/*"
+  to = "/images/:splat"
+  status = 200
+  force = true
+[[redirects]]
+  from = "https://autocar-bruxelles.com/*"
+  to = "/en/:splat"
+  status = 200
+  force = true

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you – request sent | Autocar Bruxelles</title>
+<meta name="description" content="Your request has been sent.">
+<meta name="theme-color" content="#230101">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://autocar-bruxelles.com/thank-you/">
+
+<meta property="og:type" content="website"><meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Thank you – request sent | Autocar Bruxelles"><meta property="og:description" content="Your request has been sent.">
+<meta property="og:url" content="https://autocar-bruxelles.com/thank-you/"><meta property="og:image" content="https://autocar-bruxelles.com/images/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400;1,500&family=DM+Sans:wght@300;400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" id="mast">
+  <a class="mail" href="mailto:info@autocar-bruxelles.be">info@autocar-bruxelles.be</a>
+  <a href="/" class="logo" aria-label="Autocar Bruxelles – home"><span class="l1">Autocar</span><span class="l2">Bruxelles</span><span class="l3">The ideal solution</span></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu"><span>Menu</span><i></i></button>
+  <nav class="sub" aria-label="Quick links"><a href="/">Home</a><a href="/services/">Services</a><a href="/pricing/">Pricing</a><a href="/contact/">Contact</a><a href="/blog/">Blog</a></nav>
+</header>
+<div class="mobile-menu" id="mobile-menu"><nav aria-label="Main navigation"><a href="/">Home</a><a href="/services/">Services</a><a href="/pricing/">Pricing</a><a href="/contact/">Contact</a><a href="/blog/">Blog</a></nav><p class="mm-contact"><a href="tel:+3224460187">+32 244 60 187</a><br><a href="mailto:info@autocar-bruxelles.be">info@autocar-bruxelles.be</a></p></div>
+<main id="main">
+<section class="page-hero dark"><div class="wrap"><h1 class="reveal"><em>Thank</em> you!</h1><p class="sub reveal" style="--d:.15s">Your request has been sent. We will get back to you very shortly.</p></div></section>
+<section class="light"><div class="wrap"><p>Urgent? Call us on <a href="tel:+3224460187" style="border-bottom:1px solid">+32 244 60 187</a>.</p><div class="btns"><a class="btn" href="/">Back to home →</a></div></div></section>
+</main>
+<footer class="dark"><div class="wrap">
+  <a href="/" class="logo flogo"><span class="l1">Autocar</span><span class="l2">Bruxelles</span><span class="l3">The ideal solution</span></a>
+  <nav aria-label="Footer"><a href="/">Home</a><a href="/services/">Services</a><a href="/pricing/">Pricing</a><a href="/contact/">Contact</a><a href="/blog/">Blog</a></nav>
+  <p>Coach, bus and minibus hire with driver in Brussels, across Belgium and Europe.</p>
+  <p><a class="l" href="tel:+3224460187">+32 244 60 187</a> &nbsp;·&nbsp; <a class="l" href="mailto:info@autocar-bruxelles.be">info@autocar-bruxelles.be</a></p>
+  <small>© Brussels Coach Service 2007-2026 | Bookings and information | Coach hire with driver</small>
+</div></footer>
+<div class="callbar"><a href="tel:+3224460187">Call +32 244 60 187</a></div>
+<script>
+const d=document.documentElement,b=document.querySelector('.burger'),m=document.getElementById('mast');
+const onS=()=>m.classList.toggle('scrolled',scrollY>(m.classList.contains('scrolled')?10:80));addEventListener('scroll',onS,{passive:true});onS();
+b.onclick=()=>b.setAttribute('aria-expanded',d.classList.toggle('menu-open'));
+document.querySelectorAll('.mobile-menu a').forEach(a=>a.onclick=()=>{d.classList.remove('menu-open');b.setAttribute('aria-expanded','false')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

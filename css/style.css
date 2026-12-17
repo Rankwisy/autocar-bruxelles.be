@@ -161,3 +161,5 @@ header.top.scrolled .logo .l1{font-size:1.5rem}
 header.top.scrolled .logo .l2{font-size:1.2rem}
 header.top.scrolled .logo .l3{max-height:0;opacity:0;margin-top:0}
 html{scroll-padding-top:8rem}
+header.top nav.sub a.lang{border:1px solid var(--line);padding:0 .7rem;opacity:1;color:var(--accent)}
+.mm-lang{margin-top:1.2rem;font-family:var(--font-head);font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--accent);border-bottom:1px solid var(--accent);padding-bottom:.3rem}
