@@ -174,3 +174,7 @@ header.top nav.sub a.lang{border:1px solid var(--line);padding:0 .7rem;opacity:1
 .post details{margin:0}
 .dark .copy h3{color:var(--accent);font-size:1.25rem;margin-bottom:.8rem}
 .dark .copy p+p{margin-top:.9rem}
+
+/* blog hero image */
+.page-hero.blog-hero{background:linear-gradient(90deg,rgba(35,1,1,.94) 0%,rgba(35,1,1,.62) 48%,rgba(35,1,1,.12) 100%),url(/images/blog-hero.jpg) center right/cover no-repeat;padding-bottom:9rem}
+@media(max-width:700px){.page-hero.blog-hero{background:linear-gradient(180deg,rgba(35,1,1,.9),rgba(35,1,1,.7)),url(/images/blog-hero.jpg) 70% center/cover no-repeat;padding-bottom:6rem}}
