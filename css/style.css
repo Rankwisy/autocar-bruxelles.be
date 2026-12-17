@@ -68,8 +68,13 @@ header.top nav.sub a[aria-current]{border-bottom:1px solid var(--accent)}
 @media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
 
 /* HERO */
-.hero{min-height:100vh;display:flex;align-items:flex-end;position:relative;padding-bottom:5rem;
-  background:linear-gradient(0deg,var(--bg) 8%,rgba(35,1,1,.55) 45%,rgba(35,1,1,.25)),linear-gradient(90deg,rgba(35,1,1,.8) 0,rgba(35,1,1,0) 65%),url('/images/hero.jpg') center/cover,#3a0a0a}
+.hero{min-height:100vh;display:flex;align-items:flex-end;position:relative;padding-bottom:5rem;overflow:hidden;background:#3a0a0a}
+/* slow cinematic motion on the hero photo (CSS only) */
+.hero::before{content:'';position:absolute;inset:-5%;background:url('/images/hero.jpg') center/cover;z-index:0;will-change:transform,filter;animation:heroMove 24s ease-in-out infinite alternate}
+.hero::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(0deg,var(--bg) 8%,rgba(35,1,1,.55) 45%,rgba(35,1,1,.25)),linear-gradient(90deg,rgba(35,1,1,.8) 0,rgba(35,1,1,0) 65%)}
+.hero>.wrap{position:relative;z-index:2}
+@keyframes heroMove{0%{transform:scale(1.04) translate3d(0,0,0);filter:brightness(1) saturate(1)}50%{filter:brightness(1.07) saturate(1.05)}100%{transform:scale(1.15) translate3d(-2.4%,-1.4%,0);filter:brightness(1.02) saturate(1.02)}}
+@media(prefers-reduced-motion:reduce){.hero::before{animation:none;transform:scale(1.04)}}
 .hero p.badge{font-family:var(--font-head);font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;margin:2rem 0 0;opacity:.85;max-width:640px;line-height:1.9}
 .page-hero{padding:10rem 1.5rem 5rem;border-bottom:1px solid var(--line)}
 @media(min-width:768px){.page-hero{padding:12rem 3rem 6rem}}
