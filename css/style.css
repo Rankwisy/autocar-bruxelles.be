@@ -178,3 +178,12 @@ header.top nav.sub a.lang{border:1px solid var(--line);padding:0 .7rem;opacity:1
 /* blog hero image */
 .page-hero.blog-hero{background:linear-gradient(90deg,rgba(35,1,1,.94) 0%,rgba(35,1,1,.62) 48%,rgba(35,1,1,.12) 100%),url(/images/blog-hero.jpg) center right/cover no-repeat;padding-bottom:9rem}
 @media(max-width:700px){.page-hero.blog-hero{background:linear-gradient(180deg,rgba(35,1,1,.9),rgba(35,1,1,.7)),url(/images/blog-hero.jpg) 70% center/cover no-repeat;padding-bottom:6rem}}
+
+/* header logo: "Autocar Bruxelles" on one line, compact on desktop */
+@media(min-width:768px){
+header.top .logo{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:baseline;column-gap:1rem}
+header.top .logo .l1{font-size:clamp(1.5rem,2.3vw,2.2rem);letter-spacing:.4em;margin-right:-.4em}
+header.top .logo .l2{font-size:clamp(1.5rem,2.3vw,2.2rem);margin-top:0}
+header.top .logo .l3{flex-basis:100%;justify-content:center;margin-top:.7rem}
+header.top.scrolled .logo .l1,header.top.scrolled .logo .l2{font-size:1.25rem}
+}
