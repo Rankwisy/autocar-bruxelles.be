@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://autocar-bruxelles.com/</loc></url>
-  <url><loc>https://autocar-bruxelles.com/services/</loc></url>
-  <url><loc>https://autocar-bruxelles.com/pricing/</loc></url>
-  <url><loc>https://autocar-bruxelles.com/contact/</loc></url>
-  <url><loc>https://autocar-bruxelles.com/blog/</loc></url>
-  <url><loc>https://autocar-bruxelles.com/blog/book-a-coach-brussels/</loc></url>
-  <url><loc>https://autocar-bruxelles.com/blog/coach-hire-price-brussels/</loc></url>
-  <url><loc>https://autocar-bruxelles.com/blog/minibus-or-coach-which-size-brussels/</loc></url>
-  <url><loc>https://autocar-bruxelles.com/blog/airport-transfer-brussels-coach/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://autocar-bruxelles.com/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://autocar-bruxelles.com/"/><xhtml:link rel="alternate" hreflang="fr-BE" href="https://autocar-bruxelles.be/"/></url>
+  <url><loc>https://autocar-bruxelles.com/services/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://autocar-bruxelles.com/services/"/><xhtml:link rel="alternate" hreflang="fr-BE" href="https://autocar-bruxelles.be/services/"/></url>
+  <url><loc>https://autocar-bruxelles.com/pricing/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://autocar-bruxelles.com/pricing/"/><xhtml:link rel="alternate" hreflang="fr-BE" href="https://autocar-bruxelles.be/nos-tarifs/"/></url>
+  <url><loc>https://autocar-bruxelles.com/contact/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://autocar-bruxelles.com/contact/"/><xhtml:link rel="alternate" hreflang="fr-BE" href="https://autocar-bruxelles.be/contact-us/"/></url>
+  <url><loc>https://autocar-bruxelles.com/blog/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://autocar-bruxelles.com/blog/"/><xhtml:link rel="alternate" hreflang="fr-BE" href="https://autocar-bruxelles.be/blog/"/></url>
+  <url><loc>https://autocar-bruxelles.com/blog/book-a-coach-brussels/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://autocar-bruxelles.com/blog/book-a-coach-brussels/"/><xhtml:link rel="alternate" hreflang="fr-BE" href="https://autocar-bruxelles.be/blog/reserver-autocar-bruxelles/"/></url>
+  <url><loc>https://autocar-bruxelles.com/blog/coach-hire-price-brussels/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://autocar-bruxelles.com/blog/coach-hire-price-brussels/"/><xhtml:link rel="alternate" hreflang="fr-BE" href="https://autocar-bruxelles.be/blog/prix-location-autocar-bruxelles/"/></url>
+  <url><loc>https://autocar-bruxelles.com/blog/minibus-or-coach-which-size-brussels/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://autocar-bruxelles.com/blog/minibus-or-coach-which-size-brussels/"/><xhtml:link rel="alternate" hreflang="fr-BE" href="https://autocar-bruxelles.be/blog/location-minibus-bruxelles/"/></url>
+  <url><loc>https://autocar-bruxelles.com/blog/airport-transfer-brussels-coach/</loc><lastmod>2026-12-18</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://autocar-bruxelles.com/blog/airport-transfer-brussels-coach/"/><xhtml:link rel="alternate" hreflang="fr-BE" href="https://autocar-bruxelles.be/blog/transfert-aeroport-bruxelles-autocar/"/></url>
 </urlset>
