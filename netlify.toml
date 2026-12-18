@@ -72,6 +72,11 @@
   status = 200
   force = true
 [[redirects]]
+  from = "https://autocar-bruxelles.com/favicon.ico"
+  to = "/favicon.ico"
+  status = 200
+  force = true
+[[redirects]]
   from = "https://autocar-bruxelles.com/*"
   to = "/en/:splat"
   status = 200
