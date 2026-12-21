@@ -200,3 +200,7 @@ header.top.scrolled .logo .l1,header.top.scrolled .logo .l2{font-size:1.25rem}
 /* services hero image */
 .page-hero.services-hero{background:linear-gradient(90deg,rgba(35,1,1,.94) 0%,rgba(35,1,1,.6) 42%,rgba(35,1,1,.1) 100%),url(/images/services-hero.jpg) center/cover no-repeat;padding-bottom:9rem}
 @media(max-width:700px){.page-hero.services-hero{background:linear-gradient(180deg,rgba(35,1,1,.9),rgba(35,1,1,.7)),url(/images/services-hero.jpg) 60% center/cover no-repeat;padding-bottom:6rem}}
+
+/* event posts hero */
+.page-hero.event-hero{background:linear-gradient(90deg,rgba(35,1,1,.94) 0%,rgba(35,1,1,.6) 42%,rgba(35,1,1,.1) 100%),url(/images/event-hero.jpg) center/cover no-repeat;padding-bottom:9rem}
+@media(max-width:700px){.page-hero.event-hero{background:linear-gradient(180deg,rgba(35,1,1,.9),rgba(35,1,1,.7)),url(/images/event-hero.jpg) 60% center/cover no-repeat;padding-bottom:6rem}}
